@@ -19,7 +19,7 @@ A robust RESTful API built with **NestJS** and **TypeORM** for managing digital 
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/JohnKing376/novacrust-task.git
    cd novacrust-task
    ```
 
@@ -84,6 +84,8 @@ curl http://localhost:3000/wallet/REPLACE_WITH_WALLET_ID
 | `POST` | `/wallet/fund` | Fund a wallet | `{ "walletId": "uuid", "amount": 100 }` |
 | `POST` | `/wallet/:id/transfer` | Transfer funds | `{ "receiverId": "uuid", "amount": 50 }` |
 | `GET` | `/wallet/:id` | Get wallet & history | None |
+
+**The Postman Collection Link**: https://crimson-water-640847-1452.postman.co/workspace/Team-Workspace~a37e0714-6272-48ff-84f9-478bfd4c72f8/collection/28693025-d96c361f-4b83-47e9-88ae-97044ed1c727?action=share&source=copy-link&creator=28693025
 
 ## 🧠 Assumptions Made
 
